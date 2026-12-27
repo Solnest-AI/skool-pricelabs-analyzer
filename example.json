@@ -1,0 +1,9 @@
+{
+  "id":"fictional-1", "pms":"airbnb", "currency":"CAD",
+  "from":"2027-01-08", "to":"2027-01-10", "stay":2,
+  "data":[
+    {"date":"2027-01-08","booking_status":"Available","price":220,"user_price":260,"min_stay":3,"market":230},
+    {"date":"2027-01-09","booking_status":"Available","price":245,"user_price":260,"min_stay":2},
+    {"date":"2027-01-10","booking_status":"Blocked","price":200,"user_price":-1,"min_stay":1}
+  ]
+}

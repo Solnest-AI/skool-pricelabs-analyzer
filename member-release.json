@@ -1,0 +1,63 @@
+{
+  "repo": "Solnest-AI/skool-pricelabs-analyzer",
+  "slug": "pricelabs-analyzer",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": ".gitignore",
+      "digest": "8bfe0898b59a8c2904a3feaa80b8e7c1464f8ee6c61bd326669a5a7f0b9513ea"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "digest": "8308ca2aa51273589906b85767c1f57685b0e7dd6da8928dca47d849d0e64d41"
+    },
+    {
+      "path": "CLAUDE.md",
+      "digest": "14787b10b9601b87b7f3586c4a157df221b3da94c89df3177800c60671b01e16"
+    },
+    {
+      "path": "README.md",
+      "digest": "db449022efef2633f0a8d443a982dd98f0bd4870528b02694280b09aa59ba5d8"
+    },
+    {
+      "path": "SKILL.md",
+      "digest": "73d5df16f970cc28b8dadec05c5a1f3877433a66ac3d01968454575acebe0fcd"
+    },
+    {
+      "path": "START HERE.md",
+      "digest": "49b66c654bac638e5e688544f1c656dc80284e7514dff7dcc0b3497336630446"
+    },
+    {
+      "path": "UPDATE.md",
+      "digest": "fef8b3a7db3d7f1faabb2ce5aaa5a831986182c156029bf70fe341cb0e8cf5ad"
+    },
+    {
+      "path": "VERSION",
+      "digest": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+    },
+    {
+      "path": "analyze.py",
+      "digest": "3634eaa6ff8fc6eddaa9d91f4ecd59c7205ea5064d44b14455fb79f7378a48a6"
+    },
+    {
+      "path": "classroom.py",
+      "digest": "5e42446ab8c30ce43f73da86041344395f03ee7774d236d61e87fbad30631364"
+    },
+    {
+      "path": "example.json",
+      "digest": "41def8a06a0115f1687581253c2564f585a2f36838bce193810704d6b6a64e87"
+    },
+    {
+      "path": "practice.py",
+      "digest": "6305f1699692c390017a203cb1e96abf312d97bbfe27efcaf9c60d988526d80f"
+    },
+    {
+      "path": "scripts/solnest_autoupdate.py",
+      "digest": "4dd30089ac3eb037b522eff2393e312f0eba1b2363bffc456edf8484c1c62466"
+    },
+    {
+      "path": "setup_member.py",
+      "digest": "801d9e20be68ec81d116384eba07ec7d0b229c4cfbf53963d68ef8041ed7a0c4"
+    }
+  ]
+}
